@@ -7,7 +7,7 @@
 ╚═╝  ╚═╝ ╚═╝  ╚══╝ ╚═╝  ╚═╝ ╚═╝     ╚═╝ ╚═╝  ╚══╝ ╚══════╝ ╚══════╝ ╚═╝ ╚══════╝
 ```
 
-A VCV Rack module developed by Dreamcache
+A VCV Rack module developed by The Will of Noise
 
 ----------------------------------------------------------------------------------
 
@@ -15,7 +15,7 @@ A VCV Rack module developed by Dreamcache
 
 A N A M N E S I S
 
-A sound can be caught, kept, and played back.
+Catch the moment. Release into sound.
 
 A N A M N E S I S is a sampler that records from the computer's microphone or an audio interface, or plays a WAV file you drop onto the panel.
 
@@ -71,16 +71,16 @@ The screen shows the waveform and the time. Record, play, and loop sit under it.
 Build from source (Rack SDK Makefile)
 
 1. Clone this repository:
+
    git clone https://github.com/armedstar/Anamnesis.git
-   cd Anamnesis
-
+     cd Anamnesis
 2. Point Make to your Rack SDK location:
+
    export RACK_DIR=/path/to/Rack-SDK
-
 3. Build and install:
-   make
-   make install
 
+   make
+     make install
 4. Restart VCV Rack.
 
 Add **Anamnesis / Sampler** from the module browser.
@@ -103,4 +103,4 @@ The panel font is K2D, licensed under the SIL Open Font License 1.1.
 
 *-Author-*
 
-Dreamcache
+The Will of Noise

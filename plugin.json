@@ -1,0 +1,24 @@
+{
+  "slug": "Anamnesis",
+  "name": "Anamnesis",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Anamnesis",
+  "author": "dreamcache",
+  "authorUrl": "https://github.com/armedstar",
+  "pluginUrl": "https://github.com/armedstar/Anamnesis",
+  "manualUrl": "https://github.com/armedstar/Anamnesis",
+  "sourceUrl": "https://github.com/armedstar/Anamnesis",
+  "donateUrl": "",
+  "modules": [
+    {
+      "slug": "Sampler",
+      "name": "Sampler",
+		"description": "Record from a mic or audio interface, or import a WAV file, then play and loop it. A MIDI note starts playback.",
+      "tags": [
+        "Sampler",
+        "Recording"
+      ]
+    }
+  ]
+}
